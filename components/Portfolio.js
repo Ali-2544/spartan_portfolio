@@ -8,7 +8,7 @@ export default function Portfolio() {
   return (
     <>
       <div className="loader">
-        <span>Muhammad Khan</span>
+        <span>Muhammad Bilal</span>
         <div />
       </div>
       <div className="cursor" />
@@ -18,7 +18,7 @@ export default function Portfolio() {
 
       <nav className="nav">
         <a href="#hero" className="brand">
-          Khan<span>Dev.</span>
+          Spartan<span>Dev.</span>
         </a>
         <div className="nav-links">
           <a href="#about">About</a>
@@ -47,21 +47,21 @@ export default function Portfolio() {
             <h1 className="hero-title split">
               Hi, I&rsquo;m
               <br />
-              <span>Muhammad Khan</span>
+              <span>Muhammad Bilal</span>
               <br />
-              Senior Full-Stack Developer
+              Senior Full-Stack Engineer
             </h1>
             <p className="hero-copy reveal-up">
-              I build high-performance web applications, SaaS platforms and
-              eCommerce solutions using React, Next.js, Node.js, WordPress and
-              Shopify.
+              I build and ship complete web applications — from React, Next.js
+              and React Native frontends to Node.js, Python (FastAPI) and Go
+              backends — across fintech, blockchain, AI and eCommerce.
             </p>
             <div className="hero-actions reveal-up">
               <a href="#projects" className="btn btn-light magnetic">
                 View Projects
               </a>
               <a href="#contact" className="btn btn-dark magnetic">
-                Contact Khan
+                Contact Bilal
               </a>
             </div>
           </div>
@@ -87,31 +87,31 @@ export default function Portfolio() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/assets/ali-boy.jpg"
-            alt="Muhammad Khan developer profile placeholder"
+            alt="Muhammad Bilal engineer profile placeholder"
           />
         </div>
         <div className="about-copy parallax-right">
           <p className="tiny">01 · ABOUT ME</p>
           <h2 className="split">
-            I build scalable web applications, SaaS platforms and eCommerce
-            solutions with clean interfaces and strong backend systems.
+            I design microservices, build real-time data pipelines and deliver
+            cross-platform interfaces used by thousands of users.
           </h2>
           <p>
-            I&rsquo;m Muhammad Khan, a Senior Full-Stack Developer with 9+ years
-            of professional experience designing, developing and delivering
-            scalable web applications, SaaS platforms and eCommerce solutions for
-            local and international clients. I work with React.js, Next.js,
-            Node.js, WordPress and Shopify to deliver clean, maintainable and
-            high-performing solutions.
+            I&rsquo;m Muhammad Bilal, a Senior Full-Stack Engineer with 8+ years
+            of experience building and shipping complete web applications. I work
+            across React, Next.js and React Native on the frontend and Node.js
+            (Express, NestJS), Python (FastAPI) and Go (Gin) on the backend,
+            having led the full-stack delivery of 15+ production applications
+            across fintech, blockchain, AI and eCommerce.
           </p>
           <div className="about-stats">
             <div>
-              <strong>9+</strong>
+              <strong>8+</strong>
               <span>Years Exp.</span>
             </div>
             <div>
-              <strong>25+</strong>
-              <span>Projects</span>
+              <strong>15+</strong>
+              <span>Apps Shipped</span>
             </div>
             <div>
               <strong>Full</strong>
@@ -129,17 +129,17 @@ export default function Portfolio() {
 
         <div className="process-left">
           <a href="#hero" className="process-logo">
-            Muhammad<span>Khan.</span>
+            Muhammad<span>Bilal.</span>
           </a>
-          <p className="kicker process-kicker split">SENIOR FULL-STACK DEVELOPER</p>
+          <p className="kicker process-kicker split">SENIOR FULL-STACK ENGINEER</p>
           <h2 className="process-title split">
             Let me show you
             <br />
             how I <span>build</span>
             <br />
-            scalable <span>digital</span>
+            scalable <span>distributed</span>
             <br />
-            <span>products.</span>
+            <span>systems.</span>
           </h2>
           <p className="process-intro process-intro-dark">
             A structured full-stack process that turns ideas into responsive,
@@ -151,7 +151,7 @@ export default function Portfolio() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/assets/ali-boy.jpg"
-              alt="Muhammad Khan developer profile placeholder"
+              alt="Muhammad Bilal engineer profile placeholder"
             />
             <span className="floating-badge code-badge">&lt;/&gt;</span>
             <span className="floating-badge ux-badge">UI/UX</span>
@@ -173,23 +173,23 @@ export default function Portfolio() {
           </div>
           <div className="process-card pc2">
             <span>02</span>
-            <h3>Design</h3>
+            <h3>Architect</h3>
             <p>
-              Plan interfaces, data flow, architecture and scalable development
-              direction.
+              Design microservices, data flow, APIs and scalable,
+              event-driven architecture.
             </p>
           </div>
           <div className="process-card pc3">
             <span>03</span>
             <h3>Build</h3>
-            <p>Build frontend apps, backend APIs, CMS solutions and integrations.</p>
+            <p>Build frontend apps, backend services, real-time pipelines and integrations.</p>
           </div>
           <div className="process-card pc4">
             <span>04</span>
-            <h3>Launch</h3>
+            <h3>Ship</h3>
             <p>
-              Optimize performance, test workflows and deploy stable
-              production-ready systems.
+              Automate CI/CD, test workflows and deploy stable,
+              zero-downtime production systems.
             </p>
           </div>
 
@@ -210,7 +210,7 @@ export default function Portfolio() {
         <div className="section-head center">
           <p className="tiny">03 · SELECTED WORK</p>
           <h2 className="split">
-            Selected SaaS, eCommerce and CMS projects delivered worldwide.
+            Selected fintech, blockchain, AI and eCommerce products delivered worldwide.
           </h2>
         </div>
         <div className="project-controls">
@@ -250,7 +250,7 @@ export default function Portfolio() {
         <div className="section-head">
           <p className="tiny dark">04 · EXPERTISE</p>
           <h2 className="split dark-title">
-            Tech stack built for modern products.
+            Tech stack built for modern, distributed products.
           </h2>
         </div>
         <div className="skill-cloud">
@@ -283,7 +283,7 @@ export default function Portfolio() {
         <div className="section-head center">
           <p className="tiny">06 · CORE COMPETENCIES</p>
           <h2 className="split">
-            What I bring to every product, from planning to deployment.
+            What I bring to every product, from architecture to deployment.
           </h2>
         </div>
         <div className="award-grid">
@@ -301,35 +301,27 @@ export default function Portfolio() {
         <div className="contact-box">
           <p className="tiny">07 · CONTACT</p>
           <h2 className="split">
-            Need a senior full-stack developer? Let&rsquo;s build something
+            Need a senior full-stack engineer? Let&rsquo;s build something
             scalable.
           </h2>
           <div className="contact-links">
-            <a className="magnetic" href="mailto:codewithpassion3@gmail.com">
+            <a className="magnetic" href="mailto:iamfullstackeng@gmail.com">
               Email
             </a>
             <a
               className="magnetic"
-              href="https://wa.me/923212274320"
+              href="https://wa.me/971555356011"
               target="_blank"
               rel="noopener noreferrer"
             >
               WhatsApp
             </a>
-            <a className="magnetic" href="tel:+923212274320">
+            <a className="magnetic" href="tel:+971555356011">
               Call
             </a>
             <a
               className="magnetic"
-              href="https://github.com/peterCode3"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub
-            </a>
-            <a
-              className="magnetic"
-              href="https://linkedin.com/in/mkhan37"
+              href="https://linkedin.com/in/code-with-passion"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -339,121 +331,125 @@ export default function Portfolio() {
         </div>
       </section>
 
-      <footer>© 2026 Muhammad Khan · Senior Full-Stack Developer</footer>
+      <footer>© 2026 Muhammad Bilal · Senior Full-Stack Engineer</footer>
     </>
   );
 }
 
 const projects = [
   {
-    tag: "Enterprise / SaaS",
+    tag: "Fintech / Blockchain",
     title: "Capital Chain",
-    desc: "Full-stack SaaS and blockchain platform with responsive front-end, back-end services, APIs and secure checkout integration.",
+    desc: "Full-stack blockchain and fintech platform with a responsive front-end, back-end services, secure APIs and integrated checkout flows.",
     href: "https://capitalchain.co",
+  },
+  {
+    tag: "NFT / Web3",
+    title: "ZENNFT — Nomo App",
+    desc: "NFT gallery and minting Webon for the Nomo App, with a React/TypeScript UI and a blockchain integration layer using Graph Node indexing for real-time data.",
+    href: "https://nomo.app",
   },
   {
     tag: "Crypto / Media",
     title: "Coin Edition",
-    desc: "High-performance crypto news and media platform with custom CMS, fast page loads and SEO-focused architecture.",
+    desc: "High-traffic crypto news platform with real-time price tickers, SEO-optimized rendering and cached content APIs serving thousands of daily readers.",
     href: "https://coinedition.com",
   },
   {
-    tag: "Logistics / Business",
-    title: "eNorth Logistics",
-    desc: "Logistics and freight web application with clean UI, API-driven content and scalable, production-ready structure.",
-    href: "https://enorthlogistics.com",
+    tag: "Fintech / Compliance",
+    title: "AML Watcher",
+    desc: "AML and sanctions screening platform with large-scale data ingestion, fast search and a clean, data-dense compliance interface.",
+    href: "https://amlwatcher.com",
   },
   {
-    tag: "Shopify / eCommerce",
-    title: "Beddora",
-    desc: "Custom Shopify store with theme customization, advanced filtering and an optimized, conversion-focused shopping experience.",
-    href: "https://beddora.ca",
+    tag: "AI / Media",
+    title: "Media Watcher",
+    desc: "AI-powered media intelligence platform integrating LLM pipelines with a streaming, real-time analysis interface.",
+    href: "https://mediawatcher.ai",
   },
   {
-    tag: "Shopify / Retail",
-    title: "Dr. Scent",
-    desc: "Shopify eCommerce build with custom apps, third-party integrations and performance and responsiveness improvements.",
-    href: "https://dr-scent.com",
-  },
-  {
-    tag: "Fitness / Sports",
-    title: "3P Weightlifting",
-    desc: "Fitness and sports platform built for speed and responsiveness with a modern, accessible user interface.",
-    href: "https://3pweightlifting.com",
-  },
-  {
-    tag: "Security / Corporate",
-    title: "G Force Security",
-    desc: "Corporate security website with custom WordPress development, SEO best practices and strong on-page performance.",
-    href: "https://gforcesecurity.ca",
+    tag: "AI / Biometrics",
+    title: "Facia",
+    desc: "Face recognition and liveness detection product with a responsive front-end and AI-backed verification APIs.",
+    href: "https://facia.ai",
   },
   {
     tag: "Automotive",
     title: "Nissan Dubai",
-    desc: "Automotive web experience with responsive interfaces, API integrations and optimized performance across devices.",
+    desc: "Automotive web experience with an interactive vehicle configurator, test-drive booking and dealership inventory API integrations.",
     href: "https://en.nissan-dubai.com",
+  },
+  {
+    tag: "Jobs / Platform",
+    title: "Jobs For U",
+    desc: "Job listings and recruitment platform with search, filtering and an API-driven, scalable architecture.",
+    href: "https://jobsforu.ca",
+  },
+  {
+    tag: "eCommerce",
+    title: "Crazy Cups",
+    desc: "End-to-end eCommerce build with a filterable product catalog, cart and a secure order-management and checkout pipeline.",
+    href: "https://crazycups.com",
   },
 ];
 
 const skills = [
   "React.js",
   "Next.js",
-  "JavaScript ES6+",
+  "React Native",
   "TypeScript",
+  "Tailwind CSS",
+  "Redux",
   "Node.js",
-  "Express.js",
-  "HTML5",
-  "CSS3",
-  "Tailwind",
-  "Bootstrap",
-  "PHP",
+  "Express",
+  "NestJS",
+  "Python",
+  "FastAPI",
+  "Go (Gin)",
   "REST APIs",
   "GraphQL",
-  "Databases",
-  "WordPress",
-  "WooCommerce",
-  "Elementor",
-  "ACF",
-  "Shopify",
-  "Liquid",
-  "Custom Apps",
-  "Yoast SEO",
-  "Schema Markup",
-  "Technical SEO",
-  "Git",
-  "GitHub",
+  "WebSockets",
+  "gRPC",
+  "Microservices",
+  "PostgreSQL",
+  "MongoDB",
+  "Redis",
+  "Prisma",
+  "Docker",
+  "Kubernetes",
+  "GitHub Actions",
+  "CI/CD",
+  "JWT / OAuth2",
+  "LLM / OpenAI",
+  "NFT / dApps",
+  "Jest",
+  "Cypress",
 ];
 
 const experience = [
   {
-    period: "Dec 2025 · Present",
-    role: "Software Developer",
-    company: "Capital Chain — Dubai, UAE (Remote)",
-    desc: "Develop and maintain full-stack web and blockchain-related platforms, build responsive front-ends, back-end services and APIs, contribute to architecture and implement security best practices in Agile teams.",
-  },
-  {
-    period: "Oct 2025 · Nov 2025",
-    role: "Full-Stack Developer",
-    company: "Ezify SMC Pvt. Ltd. — Lahore, Pakistan",
-    desc: "Built and maintained web and eCommerce platforms with an international team using React.js, Next.js, Node.js and Express.js, created custom Shopify apps and integrations and improved performance and UX.",
-  },
-  {
-    period: "Feb 2022 · Oct 2025",
+    period: "Apr 2025 · Feb 2026",
     role: "Senior Full-Stack Developer",
-    company: "Insightful Ideas — Islamabad, Pakistan",
-    desc: "Designed complete web apps with React, Next.js, Node.js and Tailwind, built custom WordPress themes and plugins, developed Shopify stores and apps, and delivered 15+ international projects across Canada, UAE, USA and Europe.",
+    company: "Ezify SMC Ltd — Canada (Remote)",
+    desc: "Architected a full-stack Data Management System (BDAS) and a Sales CRM handling millions of lead records, with React/Next.js dashboards, a NestJS ingestion pipeline, RBAC, real-time chat and Docker-based CI/CD on Linux servers.",
   },
   {
-    period: "Jan 2019 · Jan 2022",
-    role: "Senior Frontend Developer",
-    company: "Emaan Creations — Lahore, Pakistan",
-    desc: "Developed responsive, modern user interfaces, integrated frontend components with REST APIs and CMS platforms, optimized performance and cross-browser compatibility and mentored junior developers.",
+    period: "Feb 2023 · Apr 2025",
+    role: "Senior Full-Stack Developer",
+    company: "Neo Zentech — DMCC, Dubai",
+    desc: "Led the ZENNFT Webon for the Nomo App and built SmartWorkforceAI, a FastAPI + OpenAI chatbot platform, plus event registration and live-streaming products. Mentored at the ZENCON 2023 Hackathon in Brazil.",
   },
   {
-    period: "Aug 2017 · Jan 2019",
-    role: "Web Developer",
-    company: "1DOT Digital — Lahore, Pakistan",
-    desc: "Developed business and eCommerce websites using WordPress and PHP, customized WooCommerce stores and payment gateways and implemented responsive designs, SEO and speed/security improvements.",
+    period: "Jan 2021 · Jan 2023",
+    role: "Full-Stack Developer",
+    company: "TNC IT Group — Business Bay, Dubai",
+    desc: "Built CoinEdition, StreamCoin and the ABBC Block Explorer end-to-end — real-time crypto tickers, blockchain transactions, indexing engines and monitoring APIs. Awarded Employee of the Year.",
+  },
+  {
+    period: "Aug 2017 · Jan 2021",
+    role: "Developer → Team Lead",
+    company: "AltSpaceStudio — Business Bay, Dubai",
+    desc: "Delivered the Nissan Dubai website, Sonder booking platform and multiple eCommerce stores. Promoted to Team Lead, managing senior developers and setting architecture and code-review standards.",
   },
 ];
 
@@ -461,16 +457,16 @@ const awards = [
   {
     num: "01",
     title: "Full-Stack Engineering",
-    desc: "Building responsive front-end interfaces alongside back-end services, APIs and database integrations end to end with clean, maintainable code.",
+    desc: "React, Next.js and React Native frontends paired with Node.js, Python (FastAPI) and Go (Gin) backends, REST/GraphQL APIs and database integrations, end to end.",
   },
   {
     num: "02",
-    title: "CMS & eCommerce",
-    desc: "Custom WordPress themes and plugins with Elementor, ACF and Yoast, plus Shopify stores, custom apps and third-party integrations.",
+    title: "AI & Blockchain",
+    desc: "LLM/OpenAI chatbot platforms, NFT marketplaces, dApp architecture and Graph Node indexing for real-time on-chain data retrieval.",
   },
   {
     num: "03",
-    title: "Performance & SEO",
-    desc: "Technical SEO, schema markup and Core Web Vitals tuning with Lighthouse and PageSpeed for fast, discoverable, production-ready sites.",
+    title: "Architecture & DevOps",
+    desc: "Microservices, event-driven design and real-time data pipelines, deployed with Docker, Kubernetes and GitHub Actions CI/CD for zero-downtime releases.",
   },
 ];

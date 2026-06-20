@@ -1,9 +1,9 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Muhammad Khan | Senior Full-Stack Developer Portfolio",
+  title: "Muhammad Bilal | Senior Full-Stack Engineer Portfolio",
   description:
-    "Muhammad Khan — Senior Full-Stack Developer with 9+ years of experience building scalable web applications, SaaS platforms and eCommerce solutions with React, Next.js, Node.js, WordPress and Shopify.",
+    "Muhammad Bilal — Senior Full-Stack Engineer with 8+ years of experience building and shipping complete web applications with React, Next.js, React Native, Node.js, Python (FastAPI) and Go across fintech, blockchain, AI and eCommerce.",
 };
 
 export const viewport = {
